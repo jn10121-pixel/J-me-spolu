@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Jíme spolu",
+  "short_name": "Jíme spolu",
+  "description": "Rodinný jídelníček, recepty, zásoby a nákupní seznam.",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#fff7ed",
+  "orientation": "portrait"
+}
